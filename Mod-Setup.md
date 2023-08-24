@@ -30,4 +30,4 @@ The required fields and appropriate descriptions are described by this [schema](
 # `init.lua`
 
 This file contains the actual code of your mod, you can go ahead and implement your awesome mod here.  
-For more information on special functions, ... see [Lua Environment](https://github.com/CoroModLoader/loader/wiki/Lua-Environment)
+For more information on special functions, etc... see [Lua Environment](https://github.com/CoroModLoader/loader/wiki/Lua-Environment)
