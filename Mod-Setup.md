@@ -2,7 +2,7 @@ On this page we'll explain how to create your first mod.
 
 # Mod Template
 
-We recommend using our [vscode-mod-template]() for an easy quick-start.  
+We recommend using our [vscode-mod-template](https://github.com/CoroModLoader/vscode-mod-template) for an easy quick-start.  
 
 # Directory Structure
 
